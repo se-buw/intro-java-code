@@ -8,7 +8,8 @@
     { "name": "04-math-strings", "path": "code/04-math-strings" },
     { "name": "05-loops", "path": "code/05-loops" },
     { "name": "06-methods", "path": "code/06-methods" },
-    { "name": "07-arrays", "path": "code/07-arrays" }
+    { "name": "07-arrays", "path": "code/07-arrays" },
+    { "name": "08-classes", "path": "code/08-classes" }
   ],
   "settings": {
     "java.project.sourcePaths": ["."],
