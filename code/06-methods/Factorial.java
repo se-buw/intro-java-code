@@ -2,7 +2,7 @@
 /** Computes factorials with a recursive method. */
 public class Factorial {
     // region factorial
-    /** Returns n! for n >= 0. */
+    /** Returns n! for 0 <= n <= 20. */
     public static long factorial(int n) {
         if (n <= 1) {
             return 1;
