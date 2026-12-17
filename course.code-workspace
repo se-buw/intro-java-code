@@ -10,7 +10,8 @@
     { "name": "06-methods", "path": "code/06-methods" },
     { "name": "07-arrays", "path": "code/07-arrays" },
     { "name": "08-classes", "path": "code/08-classes" },
-    { "name": "09-inheritance", "path": "code/09-inheritance" }
+    { "name": "09-inheritance", "path": "code/09-inheritance" },
+    { "name": "10-visibility-exceptions", "path": "code/10-visibility-exceptions" }
   ],
   "settings": {
     "java.project.sourcePaths": [".", "broken", "warnings"],

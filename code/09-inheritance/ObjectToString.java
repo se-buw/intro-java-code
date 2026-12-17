@@ -3,7 +3,7 @@
 public class ObjectToString {
     public static void main(String[] args) {
         // region main
-        var josef = new PlainPerson("Josef Albers", 1888);
+        PlainPerson josef = new PlainPerson("Josef Albers", 1888);
         System.out.println(josef);
         String expected = josef.getClass().getName() + "@"
                 + Integer.toHexString(josef.hashCode());
