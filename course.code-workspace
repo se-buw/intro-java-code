@@ -13,7 +13,7 @@
     { "name": "09-inheritance", "path": "code/09-inheritance" }
   ],
   "settings": {
-    "java.project.sourcePaths": ["."],
+    "java.project.sourcePaths": [".", "broken", "warnings"],
     "files.exclude": { "bin": true },
     "files.associations": { "*.jsh": "java" }
   },
