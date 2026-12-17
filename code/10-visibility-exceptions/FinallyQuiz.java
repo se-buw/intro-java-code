@@ -10,7 +10,7 @@ public class FinallyQuiz {
             System.out.println("finally");
         }
     }
-    
+
     public static void main(String[] args) {
         System.out.println(attempt());
     }
